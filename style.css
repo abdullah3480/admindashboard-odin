@@ -1,0 +1,42 @@
+.sidebar{
+    background-color: gold;
+    grid-row: 1/3;
+    display: grid;
+    justify-content: center;
+    grid-template-rows: 1fr 4fr 8fr;
+   
+}
+
+.topbar{
+    background-color: black;
+}
+
+.main{
+    background-color: aqua;
+}
+body{
+    margin: 0;
+}
+.container{
+    display: grid;
+    height: 100vh;
+    width: 100vw;
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: 1fr 3.5fr;
+}
+
+ul{
+    list-style-type: none;
+    font-size: 20px;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap:1.2rem;
+}
+
+/* .nav > ul{
+    display: grid;
+    gap:1.2rem;
+    
+} */
+

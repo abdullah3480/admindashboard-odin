@@ -213,10 +213,29 @@ button{
     background-color: white;
     justify-self: center;
     box-shadow: 0px 0px 10px rgb(4,18,30) ;
+   flex-direction: column;
+
    
     
 }
+.cardtitle{
+    font-size: 16px;
+    font-weight: 600;
+    flex-grow: 1;
+    padding: 1rem;
+    padding-bottom: 0rem;
+}
+.cardcontent{
+    flex-grow: 4;
+    padding: 0.8rem;
+}
 
+.links{
+    flex-grow: 1;
+    padding-bottom: 0.8rem;
+    padding-left: 0.8rem;
+    justify-self: end;
+}
 
 .style{
     background-color: #0B2D4D;
@@ -264,5 +283,31 @@ button{
     height: 70%;
     width: auto;
     align-self: center;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+a:hover{
+    color: #007FFF;
+}
+
+a :visited{
+    color: pink;
+}
+
+
+.links{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 4px;
+    padding-right: 2.5rem;
+}
+.links > svg{
+    width: 20px;
+    height: auto;
 }
 

@@ -201,6 +201,7 @@ button{
     grid-template-columns: repeat(auto-fit,minmax(400px,1fr));
     row-gap: 25px;
     justify-content: center;
+    
 }
 
 .realcard{
@@ -211,10 +212,14 @@ button{
     border-bottom-right-radius: 10px;
     background-color: white;
     justify-self: center;
+    box-shadow: 0px 0px 10px rgb(4,18,30) ;
+   
+    
 }
 
+
 .style{
-    background-color: yellow;
+    background-color: #0B2D4D;
     width: 3%;
     height: auto;
     border-top-left-radius: 25px;
@@ -224,6 +229,8 @@ button{
 .card{
     display: flex;
     justify-content: center;
+    
+    
 }
 
 .announcements ,.trending{
@@ -244,6 +251,8 @@ button{
     width: 60%;
     border-radius: 10px;
     justify-self: center;
+    box-shadow: 0px 0px 10px rgb(4,18,30) ;
+      
 }
 
 .title{

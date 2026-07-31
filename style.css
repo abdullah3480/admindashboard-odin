@@ -28,7 +28,7 @@ body{
 }
 .container{
     display: grid;
-    
+    height: 100vh;
     width: 100vw;
     grid-template-columns: 1fr 5fr;
     grid-template-rows: 0.6fr 4fr;
@@ -41,8 +41,24 @@ ul{
     padding: 0;
     display: grid;
     gap:1.2rem;
-}
+    padding-top: 4rem;
+    padding-left: 2rem;
 
+}
+li{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+/* ul > svg{
+    width: 20px;
+    height: auto;
+} */
+li > svg{
+    width: 20px;
+    height: auto;
+    color: white;
+}
 /* .nav > ul{
     display: grid;
     gap:1.2rem;
@@ -181,7 +197,7 @@ button{
 
 .projectcards{
     display: grid;
-    grid-template-rows: 1fr 1fr 1fr;
+    /* grid-template-rows: 1fr 1fr 1fr; */
     grid-template-columns: repeat(auto-fit,minmax(400px,1fr));
     row-gap: 25px;
     justify-content: center;
@@ -217,12 +233,27 @@ button{
     font-weight: 600;
     font-size: 18px;
     padding-top: 0.5rem;
+    
 }
-
+.announcementstitle ,.trendingtitle{
+    justify-self: center;
+}
 .announcementscard , .trendingcard{
     background-color: white;
     height: 100%;
-    width: 80%;
+    width: 60%;
     border-radius: 10px;
+    justify-self: center;
+}
+
+.title{
+    display: flex;
+}
+
+.title > svg{
+    color: white;
+    height: 70%;
+    width: auto;
+    align-self: center;
 }
 

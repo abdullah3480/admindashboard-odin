@@ -20,7 +20,7 @@
     background-color: rgb(235, 235, 235);
     display: grid;
     grid-template-rows: 1fr 1fr 0.12fr;
-    grid-template-columns: 3.2fr 1fr;
+    grid-template-columns: 3fr 1fr;
    
 }
 body{
@@ -228,6 +228,7 @@ button{
 .cardcontent{
     flex-grow: 4;
     padding: 0.8rem;
+    padding-top: 0;
 }
 
 .links{
@@ -256,22 +257,39 @@ button{
     display: grid;
     grid-template-rows: 1fr 5fr;
     align-items: center;
-    font-weight: 600;
-    font-size: 18px;
+    
     padding-top: 0.5rem;
     
 }
 .announcementstitle ,.trendingtitle{
     justify-self: center;
+    font-weight: 600;
+    font-size: 18px;
 }
 .announcementscard , .trendingcard{
     background-color: white;
     height: 100%;
-    width: 60%;
+    width: 70%;
     border-radius: 10px;
     justify-self: center;
     box-shadow: 0px 0px 10px rgb(4,18,30) ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 30px;
+    gap: 10px;
+    
+    
       
+}
+.announcementone{
+    display: flex;
+    flex-direction: column;
+}
+
+h4,p{
+    margin: 0;
 }
 
 .title{
@@ -322,3 +340,4 @@ a :visited{
      width: 20px;
     height: auto;
 }
+

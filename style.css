@@ -305,9 +305,20 @@ a :visited{
     align-items: center;
     gap: 4px;
     padding-right: 2.5rem;
+    gap: 40px;
 }
-.links > svg{
+/* .links > svg{
     width: 20px;
     height: auto;
+} */
+
+
+.linkone,.linktwo{
+    display: flex;
+    gap: 10px;
 }
 
+.linkone > svg , .linktwo >svg{
+     width: 20px;
+    height: auto;
+}

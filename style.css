@@ -28,7 +28,7 @@ body{
     height: 100vh;
     width: 100vw;
     grid-template-columns: 1fr 5fr;
-    grid-template-rows: 1fr 3.5fr;
+    grid-template-rows: 0.6fr 4fr;
 }
 
 ul{
@@ -85,7 +85,7 @@ ul{
    
     width: 80%;
     height: 2rem;
-    background-color: gray;
+    background-color: rgb(235, 234, 234);
     border-radius: 1.2rem;
     justify-self: center;
     align-self: center;
@@ -105,4 +105,53 @@ ul{
 .account > h1{
     justify-self: center;
     align-self: center;
+}
+
+.topbarRow2{
+    display: grid;
+    grid-template-columns: 15fr 45fr 35fr;
+    justify-content: center;
+    align-items: center;
+    padding-top: 0;
+}
+
+.profilepic > svg{
+    width: 40%;
+    height: auto;
+   
+}
+
+.profilepic{
+    display: flex;
+    justify-content: center;
+}
+
+.Hi{
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.name{
+    font-size: 25px;
+    font-weight: 750;
+}
+
+.buttons{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+button{
+    background-color: #007FFF;
+    
+    border: none;
+    outline: none;
+    box-shadow: none;
+    color : white;
+    border-radius: 1.3rem;
+    font-weight: 600;
+    padding-top: 0.8rem;
+    padding-bottom: 0.8rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
 }
